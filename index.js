@@ -1,8 +1,8 @@
 const express= require("express");
 const app = express();
-
 require("dotenv").config();
-PORT = process.env.PORT || 4000 ;
+
+const PORT = process.env.PORT || 4000 ;
 
 //middleware
 app.use(express.json());
